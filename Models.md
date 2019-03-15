@@ -40,3 +40,31 @@ case class MeasurementsAndPath(saltinessValues: Array[Double], pressureValues: A
   def getPath: Array[Coordinates] = path
 }
 ```
+
+### FloatProcessor
+In unserm Projekt gibt es eine FloatProcessor Klasse, in der die Spark-Pipelines die für die REST-Schnittstellen benötigten Dateiformate erzeugen. Diese Klasse muss im Servlert initialisiert werden, da hier die Verbindungen zum Cluster und zur Datenbank aufgebaut werden. 
+```{scala}
+val sparkSession: SparkSession = SparkSession.builder().master("local[*]")
+    .appName("FloatREST_Interface")
+    .config("spark.mongodb.input.uri", "mongodb://ecco:kd23.S.W@hadoop05.f4.htw-berlin.de:27020/ecco.buoy")
+    .config("spark.mongodb.output.uri", "mongodb://ecco:kd23.S.W@hadoop05.f4.htw-berlin.de:27020/ecco.buoy")
+    .config("spark.ui.port", "4444")
+    .getOrCreate()
+
+...
+
+val floats: RDD[(String, Iterable[Float])] = MongoSpark.load(sparkSession).as[Float]
+    .map(float => float.floatSerialNo -> float).rdd.groupByKey()
+```
+
+
+
+Die Klasse enthält folgende Methoden:
+
+- retrieveCoordinatesAndIDs
+
+- retrieveMeasurementsAndPath
+
+
+
+Die Methoden sind im Code genau Dokumentiert und sollten leicht verständlich sein.
