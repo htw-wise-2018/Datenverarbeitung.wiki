@@ -1,0 +1,1 @@
+![](http://scalatra.org/images/logo-x.png)
