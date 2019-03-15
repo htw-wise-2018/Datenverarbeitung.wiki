@@ -1,1 +1,1 @@
-Welcome to the Datenverarbeitung wiki!
+Willkommen im Wiki der Datenverarbeitung!
