@@ -7,9 +7,11 @@
 ## Deployment
 ```
 $ git clone https://github.com/htw-wise-2018/Datenverarbeitung.git
-$ sbt package
+$ cd Datenverarbeitung
 $ screen -S ecco_process
-$ run sbt
+$ sbt clean
+$ sbt package
+$ sbt
 $ jetty:start
 ```
 
