@@ -7,3 +7,5 @@ http://scalatra.org/
 ---
 
 Wir haben  unseren Datenverarbeitungsservice mit diesem Framework aufgebaut. Wir haben uns für Scalatra entschieden, da es alle Funktion und Konfigurationsmöglichkeiten bietet, die wir brauchen, ohne dabei einen zu großen Overhead mitzubringen.
+
+<img src="http://scalatra.org/images/logo-x.png" width="100" />
