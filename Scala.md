@@ -1,6 +1,6 @@
 # Scala
 
-Scala ist eine funktionale und objekotrientierte Programmiersprache. Diese wird heutzutage für die Lösung für Big Data Problemen genutzt und war somit eine perfekte Wahl für unser Projekt.
+Scala ist eine funktionale und objekotrientierte Programmiersprache. Diese wird ist heutzutage für die Lösung für Big Data Problemen sehr beliebt, und war somit eine perfekte Wahl für unser Projekt.
 
 https://www.scala-lang.org/
 
