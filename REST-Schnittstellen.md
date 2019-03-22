@@ -4,7 +4,7 @@
 
 Diese Schnittstelle liefert eine Auflistung aller Bojen mit ihrem zugehörigen letzten Standort zurück.
 
-Sie wird genutzt um eine Übersicht über alle Verfügbaren daten zu erhalten.
+Sie wird genutzt um eine Übersicht über alle Verfügbaren Daten zu erhalten.
 
 ---
 
