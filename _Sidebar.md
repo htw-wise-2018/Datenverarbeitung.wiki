@@ -9,6 +9,8 @@
  [Models](Models)
 
 ## Genutzte Technologie
+ [Scala](Scala)
+
  [ApacheSpark](Apache-Spark)
 
  [Scalatra](Scalatra)
